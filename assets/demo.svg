@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="440" viewBox="0 0 840 440" role="img" aria-label="git-replay interactive HTML walkthrough preview">
+  <style>
+    .bg { fill: #0d1117; stroke: #30363d; stroke-width: 1; }
+    .bar { fill: #161b22; }
+    .panel { fill: #161b22; stroke: #30363d; stroke-width: 1; }
+    .btn { fill: #1f2630; stroke: #30363d; stroke-width: 1; }
+    .play { fill: #238636; stroke: #2ea043; stroke-width: 1; }
+    .line { stroke: #30363d; stroke-width: 1; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .fg { fill: #e6edf3; }
+    .dim { fill: #8b949e; }
+    .green { fill: #3fb950; }
+    .red { fill: #ff7b72; }
+    .blue { fill: #58a6ff; }
+    .thumb { animation: slide 6s ease-in-out infinite; }
+    @keyframes slide {
+      0%, 15% { transform: translateX(0px); }
+      40%, 60% { transform: translateX(180px); }
+      85%, 100% { transform: translateX(360px); }
+    }
+  </style>
+
+  <rect class="bg" x="0.5" y="0.5" width="839" height="439" rx="10" ry="10"/>
+  <path class="bar" d="M 10.5 1 H 829.5 A 9.5 9.5 0 0 1 839 10.5 V 58 H 1 V 10.5 A 9.5 9.5 0 0 1 10.5 1 Z"/>
+  <line class="line" x1="1" y1="58" x2="839" y2="58"/>
+  <text class="sans fg" x="22" y="28" font-size="14" font-weight="600">accordproject/apap#703: fix(server): trim host in localHttpOrigin</text>
+  <text class="mono dim" x="22" y="47" font-size="11.5">3 commits · +28 / -7</text>
+  <rect class="btn" x="706" y="16" width="112" height="26" rx="6"/>
+  <text class="sans blue" x="762" y="33" font-size="12" text-anchor="middle">View on GitHub</text>
+
+  <rect class="bar" x="1" y="59" width="838" height="46"/>
+  <line class="line" x1="1" y1="105" x2="839" y2="105"/>
+  <rect class="btn" x="20" y="69" width="54" height="26" rx="6"/>
+  <text class="sans fg" x="47" y="86" font-size="12" text-anchor="middle">Prev</text>
+  <rect class="play" x="82" y="69" width="56" height="26" rx="6"/>
+  <text class="sans fg" x="110" y="86" font-size="12" text-anchor="middle">Play</text>
+  <rect class="btn" x="146" y="69" width="54" height="26" rx="6"/>
+  <text class="sans fg" x="173" y="86" font-size="12" text-anchor="middle">Next</text>
+
+  <rect x="222" y="80" width="520" height="4" rx="2" fill="#30363d"/>
+  <rect class="thumb" x="222" y="75" width="14" height="14" rx="7" fill="#58a6ff"/>
+  <text class="mono dim" x="816" y="86" font-size="12" text-anchor="end">2 / 3</text>
+
+  <rect class="bar" x="1" y="106" width="232" height="304"/>
+  <line class="line" x1="233" y1="106" x2="233" y2="410"/>
+  <text class="sans dim" x="18" y="130" font-size="11" letter-spacing="0.8">CHANGED FILES</text>
+  <rect x="12" y="142" width="210" height="30" rx="6" fill="#1f2630" stroke="#30363d"/>
+  <text class="mono fg" x="22" y="161" font-size="11.5">server/http.ts</text>
+  <text class="mono green" x="172" y="161" font-size="11">+12</text>
+  <text class="mono red" x="200" y="161" font-size="11">-4</text>
+  <text class="mono dim" x="22" y="196" font-size="11.5">tests/http.test.ts</text>
+  <text class="mono green" x="172" y="196" font-size="11">+16</text>
+  <text class="mono red" x="200" y="196" font-size="11">-3</text>
+
+  <rect class="panel" x="253" y="122" width="566" height="62" rx="8"/>
+  <text class="sans fg" x="271" y="147" font-size="14" font-weight="600">fix(server): trim host before IPv6 bracket check</text>
+  <text class="mono dim" x="271" y="169" font-size="11.5">a1b2c3d   Vansh-Pathak-24   2026-10-28</text>
+  <text class="mono green" x="580" y="169" font-size="11.5">+12</text>
+  <text class="mono red" x="615" y="169" font-size="11.5">-4</text>
+
+  <rect class="bg" x="253" y="200" width="566" height="190" rx="8"/>
+  <path class="bar" d="M 261 201 H 811 A 7 7 0 0 1 818 208 V 231 H 254 V 208 A 7 7 0 0 1 261 201 Z"/>
+  <line class="line" x1="254" y1="231" x2="818" y2="231"/>
+  <text class="mono fg" x="268" y="220" font-size="11.5">server/http.ts (modified)</text>
+
+  <rect x="254" y="232" width="564" height="24" fill="rgba(56,139,253,0.12)"/>
+  <text class="mono blue" x="268" y="248" font-size="11.5">@@ -18,5 +18,6 @@ export function localHttpOrigin(host: string)</text>
+
+  <text class="mono dim" x="268" y="274" font-size="12">18  18   if (!host) return false;</text>
+  <rect x="254" y="282" width="564" height="22" fill="rgba(248,81,73,0.16)"/>
+  <text class="mono red" x="268" y="297" font-size="12">19      -  const isIpv6 = host.startsWith("[") &amp;&amp; host.endsWith("]");</text>
+  <rect x="254" y="304" width="564" height="22" fill="rgba(46,160,67,0.16)"/>
+  <text class="mono green" x="268" y="319" font-size="12">    19  +  const trimmed = host.trim();</text>
+  <rect x="254" y="326" width="564" height="22" fill="rgba(46,160,67,0.16)"/>
+  <text class="mono green" x="268" y="341" font-size="12">    20  +  const isIpv6 = trimmed.startsWith("[") &amp;&amp; trimmed.endsWith("]");</text>
+  <text class="mono dim" x="268" y="365" font-size="12">20  21   return isIpv6 || trimmed === "localhost";</text>
+
+  <line class="line" x1="1" y1="410" x2="839" y2="410"/>
+  <text class="mono dim" x="22" y="429" font-size="11.5">Shortcuts: Space play/pause · Left/Right switch commit · j/k switch file</text>
+</svg>
