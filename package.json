@@ -1,5 +1,5 @@
 {
-  "name": "git-replay",
+  "name": "git-storyline",
   "version": "0.1.0",
   "description": "Turn any GitHub PR or local git commit range into an interactive, self-contained HTML walkthrough",
   "type": "module",
@@ -23,6 +23,7 @@
     "walkthrough"
   ],
   "bin": {
+    "git-storyline": "dist/index.js",
     "git-replay": "dist/index.js"
   },
   "exports": {

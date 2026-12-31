@@ -20,16 +20,18 @@ Reviewing a multi-commit PR in a flat diff hides the order in which things actua
 
 ## Installation
 
+Published on npm as `git-storyline` (exposes both `git-storyline` and `git-replay` commands).
+
 Run with `npx`:
 
 ```bash
-npx git-replay --help
+npx git-storyline --help
 ```
 
 Install globally:
 
 ```bash
-npm install -g git-replay
+npm install -g git-storyline
 ```
 
 Or run from source:
