@@ -5,13 +5,13 @@
   "type": "module",
   "license": "MIT",
   "author": "Vansh Pathak <hydravansh24@gmail.com>",
-  "homepage": "https://github.com/Vansh-Pathak-24/git-replay#readme",
+  "homepage": "https://github.com/Vansh-Pathak-24/git-storyline#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Vansh-Pathak-24/git-replay.git"
+    "url": "git+https://github.com/Vansh-Pathak-24/git-storyline.git"
   },
   "bugs": {
-    "url": "https://github.com/Vansh-Pathak-24/git-replay/issues"
+    "url": "https://github.com/Vansh-Pathak-24/git-storyline/issues"
   },
   "keywords": [
     "git",
