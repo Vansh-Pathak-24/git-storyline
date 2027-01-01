@@ -1,6 +1,6 @@
 # git-replay
 
-[![CI](https://github.com/Vansh-Pathak-24/git-replay/actions/workflows/ci.yml/badge.svg)](https://github.com/Vansh-Pathak-24/git-replay/actions/workflows/ci.yml)
+[![CI](https://github.com/Vansh-Pathak-24/git-storyline/actions/workflows/ci.yml/badge.svg)](https://github.com/Vansh-Pathak-24/git-storyline/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Node](https://img.shields.io/badge/node-%3E%3D18-339933.svg)](package.json)
 
@@ -37,7 +37,7 @@ npm install -g git-storyline
 Or run from source:
 
 ```bash
-git clone https://github.com/Vansh-Pathak-24/git-replay.git
+git clone https://github.com/Vansh-Pathak-24/git-storyline.git
 cd git-replay
 npm install
 npm run build
