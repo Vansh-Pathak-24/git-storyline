@@ -5,7 +5,7 @@ Thanks for contributing to `git-replay`.
 ## Setup
 
 ```bash
-git clone https://github.com/Vansh-Pathak-24/git-replay.git
+git clone https://github.com/Vansh-Pathak-24/git-storyline.git
 cd git-replay
 npm install
 npm test
